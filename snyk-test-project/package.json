@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "express": "4.17.1",
-    "minimist": "1.2.0",
+    "minimist": "1.2.8",
     "semver": "5.7.0",
     "ms": "0.7.0",
     "dot-prop": "4.2.0",
